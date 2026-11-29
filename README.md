@@ -23,7 +23,7 @@ Les consignes propres à un cours, à un enseignant ou à un programme doivent t
 
 ## Joindre des fichiers MATLAB au PDF
 
-Le style de code fournit la commande `\matlabfile[options]{chemin}`. Elle joint le fichier au PDF et affiche son chemin en police machine à écrire (style `\texttt`), sans boîte ni icône. Le texte est cliquable grâce à `\textattachfile`. Les noms contenant des tirets bas sont affichés tels quels.
+Le style de code fournit la commande `\matlabfile[options]{chemin}`. Elle joint le fichier au PDF et affiche uniquement son nom (sans les dossiers) en police machine à écrire (style `\texttt`), sans boîte ni icône. Le texte est cliquable grâce à `\textattachfile`. Les noms contenant des tirets bas sont affichés tels quels.
 
 ```latex
 \usepackage{uqat-genie-latex/styles/code}
@@ -36,7 +36,7 @@ Le style de code fournit la commande `\matlabfile[options]{chemin}`. Elle joint 
 \matlabfile[description={Fonction de calcul des reactions}]{analyses/d1rc.m}
 ```
 
-Les chemins sont relatifs au document principal ; aucun dossier n’est imposé. Les noms contenant des tirets bas sont pris en charge. La commande utilise `attachfile2`, chargé par le style : il n’est pas nécessaire de charger `attachfile` en plus.
+Les chemins sont relatifs au document principal ; aucun dossier n’est imposé. Par exemple, `\matlabfile{analyses/fonctions/Tpoint.m}` affiche seulement `Tpoint.m`, tout en joignant le fichier situé au chemin complet. Les noms contenant des tirets bas sont pris en charge. La commande utilise `attachfile2`, chargé par le style : il n’est pas nécessaire de charger `attachfile` en plus.
 
 Cette commande joint le fichier sans afficher son contenu. Pour afficher aussi le code dans le document, utiliser séparément `\lstinputlisting[style=matlabstyle]{chemin}`. Joindre les fonctions nécessaires en plus du script principal pour permettre sa réutilisation. L’extraction des pièces jointes nécessite un lecteur PDF compatible, par exemple Adobe Acrobat Reader.
 

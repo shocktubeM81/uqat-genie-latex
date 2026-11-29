@@ -134,8 +134,15 @@
         mimetype=text/plain,
         description={Source MATLAB}%
     }%
+    % Garder le chemin complet pour la piece jointe, mais masquer les dossiers.
+    \filename@parse{#2}%
+    \edef\uqat@matlabfilename{%
+        \filename@base
+        \ifx\filename@ext\relax\else.\filename@ext\fi
+    }%
     \textattachfile[#1]{#2}{%
-        {\normalfont\ttfamily\color{black}\detokenize{#2}}%
+        {\normalfont\ttfamily\color{black}%
+            \expandafter\detokenize\expandafter{\uqat@matlabfilename}}%
     }%
     \endgroup
 }
