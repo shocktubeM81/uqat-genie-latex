@@ -8,7 +8,6 @@
 \RequirePackage{listings} % affichage de code source
 \RequirePackage{attachfile2}  % Attache d'un fichier texte
 \RequirePackage{needspace}
-\RequirePackage{url} % noms de fichiers avec tirets bas et chemins
 
 % =========================================================
 % Noms français
@@ -125,19 +124,23 @@
 % Joindre un fichier MATLAB au PDF
 % Usage : \matlabfile[options attachfile2]{chemin/du_fichier.m}
 % Le chemin est relatif au document principal, sans dossier impose.
-% Le nom est du texte ordinaire afin de rester lisible a l'impression.
+% Toute la boite du nom est une annotation de piece jointe cliquable.
 % Les reglages sont locaux et ne modifient pas les autres pieces jointes.
 % =========================================================
 \newcommand{\matlabfile}[2][]{%
     \begingroup
     \attachfilesetup{%
-        icon=Paperclip,
         color={0.98 0.34 0.09},
         mimetype=text/plain,
         description={Source MATLAB}%
     }%
-    \attachfile[#1]{#2}%
-    \nobreakspace{\small\path{#2}}%
+    \setlength{\fboxsep}{3pt}%
+    \setlength{\fboxrule}{0.4pt}%
+    \textattachfile[#1]{#2}{%
+        \fcolorbox{gray!30}{gray!10}{%
+            \normalfont\small\ttfamily\color{black}\strut\detokenize{#2}%
+        }%
+    }%
     \endgroup
 }
 
