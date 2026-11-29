@@ -183,7 +183,7 @@
 % 5. Titres, table des matières et numérotation
 % =========================================================
 %\RequirePackage{tocloft}   % personnalisation ToC / LoF / LoT
-\RequirePackage{chngcntr}   % numérotation des figures/tableaux/équations par section
+\RequirePackage{chngcntr}   % outils de numerotation, configuration dans le document
 \RequirePackage{titlesec}   % personnalisation des titres de sections
 \RequirePackage{titletoc}   % Pour le retirer dans la table des matières
 
@@ -208,9 +208,8 @@
 % {}
 % {\titlerule*[0.5pc]{.}\contentspage}
 
-\counterwithin{figure}{section}  % <-- Commenter pour numérotation continue
-\counterwithin{table}{section}   % <-- "
-\numberwithin{equation}{section} % <-- "
+% La numerotation reste continue par defaut.
+% Le document peut activer une numerotation par section dans son preambule.
 
 % =========================================================
 % 6. Hyperliens et références croisées

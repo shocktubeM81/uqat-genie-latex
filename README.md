@@ -40,6 +40,20 @@ Les chemins sont relatifs au document principal ; aucun dossier n’est imposé.
 
 Cette commande joint le fichier sans afficher son contenu. Pour afficher aussi le code dans le document, utiliser séparément `\lstinputlisting[style=matlabstyle]{chemin}`. Joindre les fonctions nécessaires en plus du script principal pour permettre sa réutilisation. L’extraction des pièces jointes nécessite un lecteur PDF compatible, par exemple Adobe Acrobat Reader.
 
+## Choisir la numérotation dans chaque document
+
+Le style `styles/uqat.sty` laisse la numérotation des figures, des tableaux et des équations continue par défaut : 1, 2, 3, etc.
+
+Pour une numérotation par section (par exemple 3.1, 3.2), ajouter les lignes souhaitées au préambule du document, après le chargement du style :
+
+```latex
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+\numberwithin{equation}{section}
+```
+
+Chaque ligne est indépendante : il est possible de numéroter les figures par section tout en conservant des tableaux et des équations numérotés en continu. Laisser ces lignes commentées ou les omettre pour conserver la numérotation continue.
+
 ## Contributions
 
 Les corrections, suggestions et améliorations sont les bienvenues.
