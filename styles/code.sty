@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{uqat-genie-latex/styles/code}[2026/04/01 Styles de code MATLAB et Python]
+\ProvidesPackage{uqat-genie-latex/styles/code}[2026/11/29 Styles de code et pieces jointes MATLAB]
 
 % =========================================================
 % Affichage de code source
@@ -8,6 +8,7 @@
 \RequirePackage{listings} % affichage de code source
 \RequirePackage{attachfile2}  % Attache d'un fichier texte
 \RequirePackage{needspace}
+\RequirePackage{url} % noms de fichiers avec tirets bas et chemins
 
 % =========================================================
 % Noms français
@@ -118,6 +119,26 @@
 	emphstyle=\color{purple!80!black},
 	morekeywords={as,assert,async,await,class,except,finally,from,global,import,
 		in,is,lambda,nonlocal,pass,raise,try,while,with,yield}
+}
+
+% =========================================================
+% Joindre un fichier MATLAB au PDF
+% Usage : \matlabfile[options attachfile2]{chemin/du_fichier.m}
+% Le chemin est relatif au document principal, sans dossier impose.
+% Le nom est du texte ordinaire afin de rester lisible a l'impression.
+% Les reglages sont locaux et ne modifient pas les autres pieces jointes.
+% =========================================================
+\newcommand{\matlabfile}[2][]{%
+    \begingroup
+    \attachfilesetup{%
+        icon=Paperclip,
+        color={0.98 0.34 0.09},
+        mimetype=text/plain,
+        description={Source MATLAB}%
+    }%
+    \attachfile[#1]{#2}%
+    \nobreakspace{\small\path{#2}}%
+    \endgroup
 }
 
 \endinput

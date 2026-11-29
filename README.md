@@ -10,9 +10,7 @@ Il s’adresse aux étudiants et étudiantes en génie qui souhaitent disposer d
 
 ## État du projet
 
-Le dépôt est en cours de préparation. Les fichiers de style, les modèles et les exemples seront ajoutés progressivement.
-
-Les instructions d’installation et d’utilisation seront précisées lorsque les premiers fichiers seront disponibles.
+Les styles communs sont disponibles dans `styles/`. Les modèles et les exemples seront ajoutés progressivement.
 
 ## Principes
 
@@ -22,6 +20,25 @@ Les instructions d’installation et d’utilisation seront précisées lorsque 
 - Permettre à chacun d’adapter les modèles à ses besoins.
 
 Les consignes propres à un cours, à un enseignant ou à un programme doivent toujours être vérifiées avant de remettre un document.
+
+## Joindre des fichiers MATLAB au PDF
+
+Le style de code fournit la commande `\matlabfile[options]{chemin}`. Elle joint le fichier au PDF et affiche un trombone suivi de son chemin. Le texte du chemin reste lisible sur une copie imprimée.
+
+```latex
+\usepackage{uqat-genie-latex/styles/code}
+
+% Dans le document :
+\matlabfile{analyses/Cinematique_double_effet.m}
+\matlabfile{analyses/Cinetostatique_double_effet.m}
+
+% Options facultatives transmises a attachfile2 :
+\matlabfile[description={Fonction de calcul des reactions}]{analyses/d1rc.m}
+```
+
+Les chemins sont relatifs au document principal ; aucun dossier n’est imposé. Les noms contenant des tirets bas sont pris en charge. La commande utilise `attachfile2`, chargé par le style : il n’est pas nécessaire de charger `attachfile` en plus.
+
+Cette commande joint le fichier sans afficher son contenu. Pour afficher aussi le code dans le document, utiliser séparément `\lstinputlisting[style=matlabstyle]{chemin}`. Joindre les fonctions nécessaires en plus du script principal pour permettre sa réutilisation. L’extraction des pièces jointes nécessite un lecteur PDF compatible, par exemple Adobe Acrobat Reader.
 
 ## Contributions
 
