@@ -124,7 +124,7 @@
 % Joindre un fichier MATLAB au PDF
 % Usage : \matlabfile[options attachfile2]{chemin/du_fichier.m}
 % Le chemin est relatif au document principal, sans dossier impose.
-% Toute la boite du nom est une annotation de piece jointe cliquable.
+% Le nom en police machine a ecrire est la zone cliquable.
 % Les reglages sont locaux et ne modifient pas les autres pieces jointes.
 % =========================================================
 \newcommand{\matlabfile}[2][]{%
@@ -134,12 +134,8 @@
         mimetype=text/plain,
         description={Source MATLAB}%
     }%
-    \setlength{\fboxsep}{3pt}%
-    \setlength{\fboxrule}{0.4pt}%
     \textattachfile[#1]{#2}{%
-        \fcolorbox{gray!30}{gray!10}{%
-            \normalfont\small\ttfamily\color{black}\strut\detokenize{#2}%
-        }%
+        {\normalfont\ttfamily\color{black}\detokenize{#2}}%
     }%
     \endgroup
 }

@@ -23,7 +23,7 @@ Les consignes propres à un cours, à un enseignant ou à un programme doivent t
 
 ## Joindre des fichiers MATLAB au PDF
 
-Le style de code fournit la commande `\matlabfile[options]{chemin}`. Elle joint le fichier au PDF et affiche son chemin dans une boîte grise cliquable, sans icône. Toute la boîte donne accès à la pièce jointe avec `\textattachfile`. Les noms contenant des tirets bas sont affichés tels quels.
+Le style de code fournit la commande `\matlabfile[options]{chemin}`. Elle joint le fichier au PDF et affiche son chemin en police machine à écrire (style `\texttt`), sans boîte ni icône. Le texte est cliquable grâce à `\textattachfile`. Les noms contenant des tirets bas sont affichés tels quels.
 
 ```latex
 \usepackage{uqat-genie-latex/styles/code}
