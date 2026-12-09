@@ -36,6 +36,12 @@ Le présent README décrit leur utilisation et sera enrichi au fil des améliora
 
 Les consignes propres à un cours, à un enseignant ou à un programme doivent toujours être vérifiées avant de remettre un document.
 
+## Créer un rapport
+
+Le guide [INSTRUCTIONS.md](INSTRUCTIONS.md) explique comment préparer un nouveau rapport : installation des outils, récupération des styles, organisation des fichiers, configuration, page titre, bibliographie, annexes et compilation.
+
+Il contient les exemples à recopier dans les fichiers du rapport et reprend une organisation séparant le contenu des styles communs.
+
 ## Joindre des fichiers MATLAB au PDF
 
 Le style de code fournit la commande `\matlabfile[options]{chemin}`. Elle joint le fichier au PDF et affiche uniquement son nom (sans les dossiers) en police machine à écrire (style `\texttt`), sans boîte ni icône. Le texte est cliquable grâce à `\textattachfile`. Les noms contenant des tirets bas sont affichés tels quels.
