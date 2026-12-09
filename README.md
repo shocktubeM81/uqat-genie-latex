@@ -10,7 +10,20 @@ Il s’adresse aux étudiants et étudiantes en génie qui souhaitent disposer d
 
 ## État du projet
 
-Les styles communs sont disponibles dans `styles/`. Les modèles et les exemples seront ajoutés progressivement.
+La version `v0.1.0` constitue une première version de référence des styles communs. Elle sert de point de départ pour les prochaines améliorations. Les modèles et les exemples seront ajoutés progressivement.
+
+### Contenu de la version v0.1.0
+
+Les fichiers de style sont regroupés dans `styles/` :
+
+| Fichier | Fonction |
+| --- | --- |
+| `uqat.sty` | Mise en forme générale des documents. |
+| `annexes.sty` | Gestion des annexes. |
+| `code.sty` | Présentation du code et ajout de fichiers MATLAB en pièces jointes au PDF. |
+| `csvtables.sty` | Création de tableaux à partir de fichiers CSV. |
+
+Le présent README décrit leur utilisation et sera enrichi au fil des améliorations.
 
 ## Principes
 
