@@ -79,7 +79,11 @@ Chaque ligne est indépendante : il est possible de numéroter les figures par s
 
 Les corrections, suggestions et améliorations sont les bienvenues.
 
-Vous pouvez ouvrir une *issue* pour signaler un problème ou proposer une idée, ou soumettre une *pull request* pour contribuer aux fichiers.
+Les modifications sont développées sur la branche [`dev`](https://github.com/shocktubeM81/uqat-genie-latex/tree/dev). Les pull requests doivent viser `dev`, puis les changements prêts pour publication sont intégrés à `main`.
+
+L’objectif est de rester conforme aux directives de l’École de génie de l’UQAT. Consultez [CONTRIBUTING.md](CONTRIBUTING.md) pour le fonctionnement des contributions et les vérifications attendues.
+
+Vous pouvez ouvrir une *issue* pour signaler un problème ou proposer une idée.
 
 ## Licence
 
