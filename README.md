@@ -12,6 +12,8 @@ Il s’adresse aux étudiants et étudiantes en génie qui souhaitent disposer d
 
 La version `v0.1.0` constitue une première version de référence des styles communs. Elle sert de point de départ pour les prochaines améliorations. Les modèles et les exemples seront ajoutés progressivement.
 
+Les versions publiées et leurs archives sont disponibles dans les [releases du projet](https://github.com/shocktubeM81/uqat-genie-latex/releases).
+
 ### Contenu de la version v0.1.0
 
 Les fichiers de style sont regroupés dans `styles/` :
